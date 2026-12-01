@@ -1,0 +1,1 @@
+{"description":"Writes one unpopular food opinion that could spark a dinner-table argument to $MAKEFUN_OUTPUT_DIR/entry.txt","license":"MIT","name":"dinner-table-argument-01","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
